@@ -1,16 +1,38 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-	<link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Speed Typing</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
-
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
+  <div id="app">
+    <h2>Speed Typing</h2>
 
+    <div class="quote-display" id="quoteDisplay">Loading quote…</div>
+    <div class="author-tag" id="quoteAuthor"></div>
+
+    <textarea
+      id="quoteInput"
+      placeholder="Start typing the quote above…"
+      autocomplete="off"
+      spellcheck="false"
+    ></textarea>
+
+    <div class="meta-row">
+      <div class="stats-group">
+        <div class="stat-pill timer">⏱ <span id="timerVal">0.0</span>s</div>
+        <div class="stat-pill">Acc <span id="accuracyVal">—</span></div>
+        <div class="stat-pill">WPM <span id="wpmVal">—</span></div>
+      </div>
+      <div class="right-group">
+        <div id="status-msg"></div>
+        <button id="new-quote-btn">New quote</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
 </body>
-
 </html>
